@@ -1,0 +1,28 @@
+# 大文件 / 教程完整副本（图片 509MB）不进仓库
+reference/images/
+reference/translations/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.local
+
+# 数据与模型权重
+*.jsonl
+*.csv
+*.parquet
+*.bin
+*.safetensors
+*.gguf
+data/
+models/
+vector_store/
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
